@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FloraAroma - Perfumes Naturales</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="enlase.css">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- SWEET ALERT -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <!-- ===== BOTÓN ARRIBA ===== -->
+    <button id="btnArriba" onclick="volverArriba()">
+        ↑
+    </button>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="img/logo.png" alt="Logo FloraAroma">
+            <h2>FloraAroma</h2>
+        </div>
+
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#ofertas">Ofertas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+
+        <div class="overlay">
+
+            <div class="contenido">
+
+                <h4>Perfumes 100% Naturales</h4>
+
+                <h1>Esencias de la Naturaleza</h1>
+
+                <p>
+                    Descubre aromas frescos, elegantes y únicos inspirados
+                    en flores, frutas y plantas naturales.
+                </p>
+
+                <button onclick="mensajeCompra()" class="btn">
+                    Comprar Ahora
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== PRODUCTOS ===== -->
+    <section class="productos" id="productos">
+
+    <h2 class="titulo-productos">
+    Nuestros Perfumes
+</h2><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <div class="contenedor-productos">
+
+            <!-- PRODUCTO 1 -->
+            <div class="card">
+
+                <div class="imagen-producto">
+                    <img src="img/perfume1.jpg" alt="Perfume Floral">
+                    <span class="etiqueta">Nuevo</span>
+                </div>
+
+                <div class="info-producto">
+                    <h3>Perfume Floral</h3>
+
+                    <p>
+                        Aroma suave de rosas y jazmín.
+                    </p>
+
+                    <div class="precio">
+                        S/ 120
+                    </div>
+
+                    <button onclick="comprar('Perfume Floral')">
+                        🛒 Comprar
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- PRODUCTO 2 -->
+            <div class="card">
+
+                <div class="imagen-producto">
+                    <img src="img/perfume2.jpg" alt="Elegance Gold">
+                    <span class="etiqueta oferta">Oferta</span>
+                </div>
+
+                <div class="info-producto">
+
+                    <h3>Elegance Gold</h3>
+
+                    <p>
+                        Fragancia elegante premium.
+                    </p>
+
+                    <div class="precio">
+                        S/ 180
+                    </div>
+
+                    <button onclick="comprar('Elegance Gold')">
+                        🛍 Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCTO 3 -->
+            <div class="card">
+
+                <div class="imagen-producto">
+                    <img src="img/perfume3.jpg" alt="Fresh Nature">
+                    <span class="etiqueta popular">Popular</span>
+                </div>
+
+                <div class="info-producto">
+
+                    <h3>Fresh Nature</h3>
+
+                    <p>
+                        Aroma cítrico refrescante.
+                    </p>
+
+                    <div class="precio">
+                        S/ 150
+                    </div>
+
+                    <button onclick="comprar('Fresh Nature')">
+                        ✨ Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCTO 4 -->
+            <div class="card">
+
+                <div class="imagen-producto">
+                    <img src="img/perfume4.jpg" alt="Luxury Rose">
+                    <span class="etiqueta">Nuevo</span>
+                </div>
+
+                <div class="info-producto">
+
+                    <h3>Luxury Rose</h3>
+
+                    <p>
+                        Fragancia floral premium.
+                    </p>
+
+                    <div class="precio">
+                        S/ 210
+                    </div>
+
+                    <button onclick="comprar('Luxury Rose')">
+                        🛒 Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCTO 5 -->
+            <div class="card">
+
+                <div class="imagen-producto">
+                    <img src="img/perfume5.jpg" alt="Ocean Blue">
+                    <span class="etiqueta oferta">Oferta</span>
+                </div>
+
+                <div class="info-producto">
+
+                    <h3>Ocean Blue</h3>
+
+                    <p>
+                        Aroma fresco inspirado en el mar.
+                    </p>
+
+                    <div class="precio">
+                        S/ 170
+                    </div>
+
+                    <button onclick="comprar('Ocean Blue')">
+                        🌊 Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCTO 6 -->
+            <div class="card">
+
+                <div class="imagen-producto">
+                    <img src="img/perfume6.jpg" alt="Sweet Vanilla">
+                    <span class="etiqueta popular">Popular</span>
+                </div>
+
+                <div class="info-producto">
+
+                    <h3>Sweet Vanilla</h3>
+
+                    <p>
+                        Fragancia dulce de vainilla.
+                    </p>
+
+                    <div class="precio">
+                        S/ 160
+                    </div>
+
+                    <button onclick="comprar('Sweet Vanilla')">
+                        ✨ Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== OFERTAS ===== -->
+    <section class="ofertas" id="ofertas">
+
+        <h2>Ofertas Especiales</h2>
+
+        <div class="oferta-box">
+
+            <i class="fa-solid fa-gift"></i>
+
+            <h3>20% de Descuento</h3>
+
+            <p>
+                Aprovecha nuestras promociones especiales
+                en perfumes exclusivos.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section class="contacto" id="contacto">
+
+        <h2>Contáctanos</h2>
+
+        <form>
+
+            <input type="text" placeholder="Ingrese su nombre">
+
+            <input type="email" placeholder="Ingrese su correo">
+
+            <textarea placeholder="Escriba su mensaje"></textarea>
+
+            <button type="button" onclick="enviarMensaje()">
+                Enviar
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+
+        <p>
+            © 2026 FloraAroma - Perfumes Naturales
+        </p>
+
+        <div id="reloj"></div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

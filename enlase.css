@@ -1,0 +1,698 @@
+/* ================================= */
+/* FUENTE Y CONFIGURACIÓN GENERAL */
+/* ================================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: 'Poppins', sans-serif;
+
+    background: #fffaf7;
+
+    color: #333;
+
+    overflow-x: hidden;
+}
+
+
+/* ================================= */
+/* NAVBAR */
+/* ================================= */
+
+.navbar{
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 18px 70px;
+
+    background: rgba(255,255,255,0.95);
+
+    backdrop-filter: blur(10px);
+
+    position: fixed;
+
+    top: 0;
+
+    z-index: 1000;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.logo{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.logo img{
+
+    width: 55px;
+}
+
+.logo h2{
+
+    color: #c46b8c;
+
+    font-size: 30px;
+
+    font-weight: 700;
+}
+
+nav{
+
+    display: flex;
+
+    gap: 30px;
+}
+
+nav a{
+
+    text-decoration: none;
+
+    color: #444;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+
+    position: relative;
+}
+
+nav a::after{
+
+    content: "";
+
+    width: 0;
+
+    height: 3px;
+
+    background: #c46b8c;
+
+    position: absolute;
+
+    bottom: -6px;
+
+    left: 0;
+
+    transition: 0.3s;
+}
+
+nav a:hover{
+
+    color: #c46b8c;
+}
+
+nav a:hover::after{
+
+    width: 100%;
+}
+
+
+/* ================================= */
+/* HERO */
+/* ================================= */
+
+.hero{
+
+    width: 100%;
+
+    height: 100vh;
+
+    background-image: url("https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?q=80&w=1200&auto=format&fit=crop");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+.overlay{
+
+    width: 100%;
+
+    height: 100%;
+
+    background: rgba(0,0,0,0.55);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.contenido{
+
+    text-align: center;
+
+    color: white;
+
+    width: 80%;
+}
+
+.contenido h4{
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+    color: #ffd6e0;
+}
+
+.contenido h1{
+
+    font-size: 75px;
+
+    margin-bottom: 20px;
+
+    font-weight: 700;
+}
+
+.contenido p{
+
+    font-size: 20px;
+
+    margin-bottom: 35px;
+
+    line-height: 1.8;
+}
+
+.btn{
+
+    padding: 16px 40px;
+
+    border: none;
+
+    background: #c46b8c;
+
+    color: white;
+
+    font-size: 18px;
+
+    border-radius: 40px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 6px 20px rgba(196,107,140,0.4);
+}
+
+.btn:hover{
+
+    background: #9f4d6d;
+
+    transform: translateY(-3px);
+}
+
+
+/* ================================= */
+/* TÍTULOS */
+/* ================================= */
+
+.productos h2,
+.ofertas h2,
+.contacto h2{
+
+    text-align: center;
+
+    font-size: 45px;
+
+    color: #c46b8c;
+
+    margin-bottom: 50px;
+
+    position: relative;
+}
+
+.productos h2::after,
+.ofertas h2::after,
+.contacto h2::after{
+
+    content: "";
+
+    width: 120px;
+
+    height: 4px;
+
+    background: #d4a373;
+
+    display: block;
+
+    margin: 12px auto;
+
+    border-radius: 10px;
+}
+
+
+/* ================================= */
+/* PRODUCTOS */
+/* ================================= */
+
+.productos{
+
+    padding: 100px 40px;
+}
+
+.contenedor-productos{
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 35px;
+
+    flex-wrap: wrap;
+}
+
+
+/* ================================= */
+/* TARJETAS */
+/* ================================= */
+
+.card{
+
+    width: 320px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+
+    transition: 0.4s;
+}
+
+.card:hover{
+
+    transform: translateY(-10px);
+}
+
+
+/* ================================= */
+/* IMAGEN */
+/* ================================= */
+
+.imagen-producto{
+
+    width: 100%;
+
+    height: 320px;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+.imagen-producto img{
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.card:hover img{
+
+    transform: scale(1.1);
+}
+
+
+/* ================================= */
+/* ETIQUETAS */
+/* ================================= */
+
+.etiqueta{
+
+    position: absolute;
+
+    top: 15px;
+
+    left: 15px;
+
+    background: #c46b8c;
+
+    color: white;
+
+    padding: 8px 16px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.oferta{
+
+    background: #ff4d6d;
+}
+
+.popular{
+
+    background: #6a5acd;
+}
+
+
+/* ================================= */
+/* INFO PRODUCTO */
+/* ================================= */
+
+.info-producto{
+
+    padding: 25px;
+
+    text-align: center;
+}
+
+.info-producto h3{
+
+    font-size: 28px;
+
+    color: #444;
+
+    margin-bottom: 10px;
+}
+
+.info-producto p{
+
+    color: #777;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+.precio{
+
+    font-size: 32px;
+
+    color: #c46b8c;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+
+/* ================================= */
+/* BOTÓN */
+/* ================================= */
+
+.info-producto button{
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    background: #c46b8c;
+
+    color: white;
+
+    font-size: 17px;
+
+    border-radius: 35px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.info-producto button:hover{
+
+    background: #9f4d6d;
+
+    transform: scale(1.05);
+}
+
+
+/* ================================= */
+/* OFERTAS */
+/* ================================= */
+
+.ofertas{
+
+    padding: 100px 20px;
+
+    background: linear-gradient(to right, #ffeaf2, #fff5f8);
+
+    text-align: center;
+}
+
+.oferta-box{
+
+    max-width: 550px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 50px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.oferta-box i{
+
+    font-size: 65px;
+
+    color: #c46b8c;
+
+    margin-bottom: 20px;
+}
+
+
+/* ================================= */
+/* CONTACTO */
+/* ================================= */
+
+.contacto{
+
+    padding: 100px 20px;
+}
+
+form{
+
+    max-width: 550px;
+
+    margin: auto;
+}
+
+form input,
+form textarea{
+
+    width: 100%;
+
+    padding: 16px;
+
+    margin-bottom: 18px;
+
+    border-radius: 15px;
+
+    border: 1px solid #ddd;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+form input:focus,
+form textarea:focus{
+
+    border-color: #c46b8c;
+
+    box-shadow: 0 0 10px rgba(196,107,140,0.2);
+}
+
+form textarea{
+
+    height: 150px;
+
+    resize: none;
+}
+
+form button{
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    background: #c46b8c;
+
+    color: white;
+
+    font-size: 18px;
+
+    border-radius: 35px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+form button:hover{
+
+    background: #9f4d6d;
+}
+
+
+/* ================================= */
+/* FOOTER */
+/* ================================= */
+
+footer{
+
+    background: #c46b8c;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+
+/* ================================= */
+/* RELOJ */
+/* ================================= */
+
+#reloj{
+
+    position: fixed;
+
+    top: 100px;
+
+    right: 20px;
+
+    background: #c46b8c;
+
+    color: white;
+
+    padding: 12px 22px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    z-index: 999;
+}
+
+
+/* ================================= */
+/* BOTÓN ARRIBA */
+/* ================================= */
+
+#btnArriba{
+
+    position: fixed;
+
+    bottom: 30px;
+
+    right: 30px;
+
+    width: 55px;
+
+    height: 55px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #c46b8c;
+
+    color: white;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    display: none;
+
+    z-index: 999;
+
+    transition: 0.3s;
+}
+
+#btnArriba:hover{
+
+    background: #9f4d6d;
+
+    transform: scale(1.1);
+}
+
+#btnArriba.mostrar{
+
+    display: block;
+}
+
+
+/* ================================= */
+/* RESPONSIVE */
+/* ================================= */
+
+@media(max-width:900px){
+
+    .navbar{
+
+        flex-direction: column;
+
+        padding: 20px;
+    }
+
+    nav{
+
+        margin-top: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .contenido h1{
+
+        font-size: 45px;
+    }
+
+    .contenido p{
+
+        font-size: 18px;
+    }
+
+    .card{
+
+        width: 90%;
+    }
+
+    #reloj{
+
+        top: 150px;
+    }
+}
